@@ -1,3 +1,6 @@
+import { useState, useEffect } from 'react';
+
+const STORAGE_KEY = 'focuscanvas_demo_tasks_v2';
 const INITIAL_DEMO_TASKS = [
   {
     id: 'demo-1',
